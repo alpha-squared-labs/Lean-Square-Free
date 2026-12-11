@@ -1,0 +1,16 @@
+name = "squareFreeQuintic"
+defaultTargets = ["SquareFreeQuintic"]
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "7b5e8b3fe214415f72518501b9849f00d27d83ab"
+
+# Lake gives the last direct dependency precedence for shared transitive pins.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "065b579eb34c2ff551de6ae0177932a0667ef550"
+
+[[lean_lib]]
+name = "SquareFreeQuintic"

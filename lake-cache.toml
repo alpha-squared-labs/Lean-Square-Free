@@ -1,0 +1,5 @@
+[[cache.service]]
+name = "lean-public"
+kind = "s3"
+artifactEndpoint = "https://s3.us-east-1.amazonaws.com/alphasquaredlabs.ai/lean-cache/artifacts"
+revisionEndpoint = "https://s3.us-east-1.amazonaws.com/alphasquaredlabs.ai/lean-cache/revisions"
