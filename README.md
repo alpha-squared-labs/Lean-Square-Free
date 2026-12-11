@@ -5,7 +5,7 @@
 Let $F\in\mathbb Z[T]$ be a fixed quintic that is irreducible over $\mathbb Q$. For all sufficiently large real $X$,
 
 $$
-\lvert\lbrace (n,p): n\in\mathbb Z,\ X<n\le 2X,\ p>X,\ p\text{ prime},\ p^2\mid F(n)\rbrace\rvert
+\lvert\lbrace (n,p): n\in\mathbb Z,\ X < n\le 2X,\ p > X,\ p\text{ prime},\ p^2\mid F(n)\rbrace\rvert
 =O_F(X^{0.99997}).
 $$
 
