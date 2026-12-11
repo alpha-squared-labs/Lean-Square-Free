@@ -2,10 +2,10 @@
 
 ## Main result (Theorem 1.2)
 
-Let $F\in\mathbb Z[T]$ be a fixed quintic that is irreducible over $\mathbb Q$. For all sufficiently large real $X$,
+Let $F\in\mathbb{Z}[T]$ be a fixed quintic that is irreducible over $\mathbb{Q}$. For all sufficiently large real $X$,
 
 $$
-\lvert\lbrace (n,p): n\in\mathbb Z,\ X < n\le 2X,\ p > X,\ p\text{ prime},\ p^2\mid F(n)\rbrace\rvert
+\lvert\lbrace (n,p): n\in\mathbb{Z},\ X < n\le 2X,\ p > X,\ p\text{ prime},\ p^2\mid F(n)\rbrace\rvert
 =O_F(X^{0.99997}).
 $$
 
@@ -23,10 +23,10 @@ $$
 
 Each error bound below holds for every real $Y\ge2$ with an implied constant depending only on the fixed polynomial $F$.
 
-- **Theorem 1.1.** If $F\in\mathbb Z[T]$ has degree five and is irreducible over $\mathbb Q$, Theorem 1.2 and a small-prime sieve give the unconditional estimate $N_F(Y)=\mathfrak{S}_F Y+O_F(Y/\log Y)$.
-  Assuming the $abc$ conjecture, Granville proved that $N_F(Y)/Y\to\mathfrak{S}_F$ as $Y\to\infty$ for every nonconstant separable $F\in\mathbb Z[T]$ with no fixed prime-square divisor. [Granville (1998), Theorem 1](https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf#page=2)
+- **Theorem 1.1.** If $F\in\mathbb{Z}[T]$ has degree five and is irreducible over $\mathbb{Q}$, Theorem 1.2 and a small-prime sieve give the unconditional estimate $N_F(Y)=\mathfrak{S}_F Y+O_F(Y/\log Y)$.
+  Assuming the $abc$ conjecture, Granville proved that $N_F(Y)/Y\to\mathfrak{S}_F$ as $Y\to\infty$ for every nonconstant separable $F\in\mathbb{Z}[T]$ with no fixed prime-square divisor. [Granville (1998), Theorem 1](https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf#page=2)
 - **Theorem 1.3.** For $F(T)=T^5+c$ with any fixed nonzero integer $c$, the density $\mathfrak{S}_F$ is positive and the error is $O_c(Y/\log Y)$. This includes reducible binomials such as $T^5-1$. When $c=0$, only $n=1$ gives a squarefree value among positive inputs. [Binomial cases](SquareFreeQuintic/Arithmetic/Density.lean#L287)
-- **Theorem 1.4.** Let $F\in\mathbb Z[T]$ be nonzero and separable over $\mathbb Q$. If each of its irreducible factors over $\mathbb Q$ has degree at most five, then $N_F(Y)=\mathfrak{S}_F Y+O_F(Y/(\log Y)^{2/3})$. The total degree of $F$ may exceed five. If $F$ has no irreducible cubic factor over $\mathbb Q$, the error improves to $O_F(Y/\log Y)$.
+- **Theorem 1.4.** Let $F\in\mathbb{Z}[T]$ be nonzero and separable over $\mathbb{Q}$. If each of its irreducible factors over $\mathbb{Q}$ has degree at most five, then $N_F(Y)=\mathfrak{S}_F Y+O_F(Y/(\log Y)^{2/3})$. The total degree of $F$ may exceed five. If $F$ has no irreducible cubic factor over $\mathbb{Q}$, the error improves to $O_F(Y/\log Y)$.
 
 In Theorems 1.1 and 1.4, $\mathfrak{S}_F>0$ if and only if for each prime $p$ there is an integer $n$ with $p^2\nmid F(n)$. If a fixed prime $p$ satisfies $p^2\mid F(n)$ for every integer $n$, then $\mathfrak{S}_F=0$ and $N_F(Y)=0$ for every real $Y$. [Local factors and fixed prime-square divisors](SquareFreeQuintic/Arithmetic/Sieve.lean#L297)
 
